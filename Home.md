@@ -2,7 +2,7 @@
 
 Install this library using composer in the require-dev section of your composer.json file:
 
-"require-dev" {
+"require-dev": {
     "pvc/testing-traits": "@dev"
 }
 
