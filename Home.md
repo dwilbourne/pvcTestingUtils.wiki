@@ -1,3 +1,13 @@
+# Installation
+
+Install this library using composer in the require-dev section of your composer.json file:
+
+"require-dev" {
+    "pvc/testing-traits": "@dev"
+}
+
+# Usage
+
 Testing traits are meant to assist in certain testing situations where you want to add certain characteristics (traits) to your mocks without writing the code from scratch.  I find the Mockery syntax more intuitive than the stock syntax from PHPUnit, and the traits in this package reflect Mockery usage.
 
 There are several traits available, as follows:
