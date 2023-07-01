@@ -10,7 +10,9 @@ Install this library using composer in the require-dev section of your composer.
 
 At the moment, the testing utilities consist solely of testing traits.
 
-Testing traits are meant to assist in certain testing situations where you want to add certain characteristics (traits) to your mocks without writing the code from scratch.  There ared two different versions of each trait: one for PHPUnit and one for Mockery.
+Testing traits are meant to assist in certain testing situations where you want to add certain sets of behavior (traits) to your mocks without writing the code from scratch.
+
+Maybe it is obvious, but note that your mock *must* have the interface appropriate for the methods of the trait you are using.  For example, let's say you want to implement array access for a mocked object.  The underlying object being mocked must be defined as implementing ArrayAccess.
 
 There are several traits available, as follows:
 
